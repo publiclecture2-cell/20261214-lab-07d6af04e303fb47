@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="ko">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>말로 찾는 KTX 승차권 | 동네일보 카드뉴스</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#fbf6ef;color:#17342c;font:16px/1.55 system-ui,sans-serif}
+main{width:min(94%,440px);margin:auto;padding:14px 0 24px}
+header{display:flex;justify-content:space-between;align-items:center;gap:8px}
+h1{font-size:20px;margin:4px 0 10px;letter-spacing:-.04em}
+a{color:#15594f;text-underline-offset:.2em}
+nav{display:flex;justify-content:space-between;align-items:center;margin:8px auto;gap:8px}
+figure{margin:0 auto;width:min(100%,42svh)}
+img{display:block;width:100%;height:auto;border-radius:12px;touch-action:pan-y}
+button{font:inherit;min-height:42px;border:1px solid #15594f;background:#fffaf3;border-radius:8px;padding:5px 14px;color:#15594f}
+button:disabled{opacity:.45}
+footer{display:flex;justify-content:space-between;gap:10px;margin-top:12px;font-size:14px}
+</style>
+<main>
+<header><a href="../">● 동네일보</a><span>카드뉴스</span></header>
+<h1>말로 찾는 KTX 승차권</h1>
+<nav aria-label="카드 이동"><button id="prev" disabled>이전</button><output aria-live="polite" id="count">1 / 4</output><button id="next">다음</button></nav>
+<section id="cards" aria-label="카드 이미지"><figure><img src="card-1.png" alt="말로 찾는 KTX 승차권 ‘모두의 AI’가 예고한 열차 예매의 변화 동네일보 · 기획기사 AI 삽화" width="1080" height="1920"></figure><figure hidden><img src="card-2.png" alt="12월 15일 ‘모두의 AI’ 출시 SK텔레콤·카카오·KT가 같은 이름으로 각자의 AI 서비스를 출시한다고 발표했다. 자료 · 과학기술정보통신부 AI 삽화" width="1080" height="1920"></figure><figure hidden><img src="card-3.png" alt="출발역과 시간을 한 문장으로 가고 싶은 곳과 시간대, 인원을 말하면 AI가 열차를 제시한다. 자료 · 과학기술정보통신부·코레일 협약 AI 삽화" width="1080" height="1920"></figure><figure hidden><img src="card-4.png" alt="첫날 어디까지 쓸 수 있었을까? SKT와 카카오는 출시 전 KTX 예매를 예고했다. 첫날 서비스별로 어디까지 가능했는지는 기사에서 확인되지 않았다. ‘모두의 AI’ 15일 출시…SKT·카카오, 대화형 KTX 예매 예고 https://heyjin.gltr-ous.us/articles/4338913862b6.html AI 삽화" width="1080" height="1920"></figure></section>
+<footer><a href="https://heyjin.gltr-ous.us/articles/4338913862b6.html">기사 원문 읽기</a><a id="download" href="card-1.png" download>현재 카드 PNG</a></footer>
+</main>
+<script>
+const cards = [...document.querySelectorAll("figure")];
+const previous = document.querySelector("#prev");
+const next = document.querySelector("#next");
+const counter = document.querySelector("#count");
+const download = document.querySelector("#download");
+let current = 0;
+function turn(delta) {
+  const target = current + delta;
+  if (target < 0 || target >= cards.length) return;
+  cards[current].hidden = true;
+  current = target;
+  cards[current].hidden = false;
+  previous.disabled = current === 0;
+  next.disabled = current === cards.length - 1;
+  counter.textContent = `${current + 1} / ${cards.length}`;
+  download.href = `card-${current + 1}.png`;
+}
+previous.onclick = () => turn(-1);
+next.onclick = () => turn(1);
+document.addEventListener("keydown", event => {
+  if (event.key === "ArrowLeft") turn(-1);
+  if (event.key === "ArrowRight") turn(1);
+});
+let origin;
+const gallery = document.querySelector("#cards");
+gallery.addEventListener("touchstart", event => { origin = event.changedTouches[0].clientX; }, {passive:true});
+gallery.addEventListener("touchend", event => {
+  if (origin === undefined) return;
+  const distance = event.changedTouches[0].clientX - origin;
+  if (Math.abs(distance) > 45) turn(distance < 0 ? 1 : -1);
+  origin = undefined;
+}, {passive:true});
+</script>
+</html>

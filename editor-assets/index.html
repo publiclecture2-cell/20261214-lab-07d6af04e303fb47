@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ko">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>카드뉴스 편집 · 동네일보</title>
+<link rel="stylesheet" href="/editor-assets/style.css">
+<main>
+  <header><a href="/">● 동네일보</a><h1>카드뉴스 편집</h1><form method="post" action="/admin/logout"><button>로그아웃</button></form></header>
+  <div class="layout">
+    <section aria-label="카드 미리보기">
+      <nav aria-label="카드 이동"><button id="prev">이전</button><output id="number"></output><button id="next">다음</button></nav>
+      <div id="frame"><div id="card"></div></div>
+    </section>
+    <aside aria-label="편집 도구">
+      <h2>카드 편집</h2>
+      <label>작업 <select id="project"></select></label>
+      <label>기사 제목 <input id="article-title" maxlength="220"></label>
+      <label>원문 주소 <input id="article-url" type="url" maxlength="800"></label>
+      <div class="actions"><button id="original">편집 가능한 원본 불러오기</button><button id="new-project">새 카드 4장</button><button id="delete">작업 삭제</button></div>
+      <div class="actions"><button id="earlier">앞으로 이동</button><button id="later">뒤로 이동</button></div>
+      <label>배경색 <input id="background" type="color"></label>
+      <label>이미지 추가·교체 <input id="upload" type="file" accept="image/png,image/jpeg,image/webp"></label>
+      <div class="actions"><button id="add-text">글자 상자 추가</button><button id="remove-layer">선택 항목 삭제</button></div>
+      <p>합쳐진 PNG의 글자는 이미지 일부입니다. 기존 문구를 고치려면 편집 가능한 원본을 불러오거나 새 카드에 글자 상자를 만드세요.</p>
+      <p>글자를 눌러 고치고 Enter로 줄을 바꾸세요. 테두리를 끌어 옮기고 오른쪽의 점을 끌어 너비를 바꿀 수 있습니다.</p>
+      <label>선택 <select id="box-list"></select></label>
+      <div class="fields">
+        <label>글꼴 <select id="family"><option value="sans">고딕</option><option value="serif">명조</option></select></label>
+        <label>크기 <input id="size" type="number" min="16" max="200"></label>
+        <label>색상 <input id="color" type="color"></label>
+        <label>굵기 <select id="weight"><option>400</option><option>500</option><option>700</option><option>900</option></select></label>
+        <label>정렬 <select id="align"><option value="left">왼쪽</option><option value="center">가운데</option><option value="right">오른쪽</option></select></label>
+      </div>
+      <div class="actions"><button id="undo">되돌리기</button><button id="reset">이 카드 처음 배치</button></div>
+      <div class="actions"><button id="save" class="primary">저장</button><button id="png">현재 카드 PNG</button></div>
+      <p><a id="saved-png" download hidden>저장된 PNG 받기</a></p>
+      <p id="status" role="status"></p>
+      <a id="source-link" hidden>기사 원문 열기</a>
+    </aside>
+  </div>
+</main>
+<script src="/editor-assets/editor.js" defer></script>
+</html>

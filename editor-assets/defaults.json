@@ -1,0 +1,230 @@
+[
+  [
+    {
+      "name": "매체",
+      "text": "동네일보  /  01",
+      "x": 80,
+      "y": 84,
+      "width": 920,
+      "size": 36,
+      "weight": 700,
+      "color": "#eabe91",
+      "align": "left"
+    },
+    {
+      "name": "제목",
+      "text": "말로 찾는\nKTX 승차권",
+      "x": 128,
+      "y": 226,
+      "width": 920,
+      "size": 102,
+      "weight": 900,
+      "color": "#fff7e9",
+      "align": "left"
+    },
+    {
+      "name": "본문",
+      "text": "‘모두의 AI’가 예고한\n열차 예매의 변화",
+      "x": 80,
+      "y": 1370,
+      "width": 920,
+      "size": 64,
+      "weight": 500,
+      "color": "#fff7e9",
+      "align": "left"
+    },
+    {
+      "name": "출처",
+      "text": "동네일보 · 기획기사",
+      "x": 80,
+      "y": 1715,
+      "width": 920,
+      "size": 30,
+      "weight": 500,
+      "color": "#fff7e9",
+      "align": "left"
+    },
+    {
+      "name": "삽화 표시",
+      "text": "AI 삽화",
+      "x": 80,
+      "y": 1845,
+      "width": 920,
+      "size": 29,
+      "weight": 500,
+      "color": "#eabe91",
+      "align": "left"
+    }
+  ],
+  [
+    {
+      "name": "매체",
+      "text": "동네일보  /  02",
+      "x": 80,
+      "y": 84,
+      "width": 920,
+      "size": 36,
+      "weight": 700,
+      "color": "#eabe91",
+      "align": "left"
+    },
+    {
+      "name": "제목",
+      "text": "12월 15일\n‘모두의 AI’ 출시",
+      "x": 80,
+      "y": 190,
+      "width": 920,
+      "size": 92,
+      "weight": 700,
+      "color": "#fff7e9",
+      "align": "left"
+    },
+    {
+      "name": "본문",
+      "text": "SK텔레콤·카카오·KT가\n같은 이름으로\n각자의 AI 서비스를 출시한다고 발표했다.",
+      "x": 80,
+      "y": 1370,
+      "width": 920,
+      "size": 54,
+      "weight": 500,
+      "color": "#fff7e9",
+      "align": "left"
+    },
+    {
+      "name": "출처",
+      "text": "자료 · 과학기술정보통신부",
+      "x": 80,
+      "y": 1715,
+      "width": 920,
+      "size": 30,
+      "weight": 500,
+      "color": "#fff7e9",
+      "align": "left"
+    },
+    {
+      "name": "삽화 표시",
+      "text": "AI 삽화",
+      "x": 80,
+      "y": 1845,
+      "width": 920,
+      "size": 29,
+      "weight": 500,
+      "color": "#eabe91",
+      "align": "left"
+    }
+  ],
+  [
+    {
+      "name": "매체",
+      "text": "동네일보  /  03",
+      "x": 80,
+      "y": 84,
+      "width": 920,
+      "size": 36,
+      "weight": 700,
+      "color": "#eabe91",
+      "align": "left"
+    },
+    {
+      "name": "제목",
+      "text": "출발역과 시간을\n한 문장으로",
+      "x": 80,
+      "y": 190,
+      "width": 920,
+      "size": 92,
+      "weight": 700,
+      "color": "#fff7e9",
+      "align": "left"
+    },
+    {
+      "name": "본문",
+      "text": "가고 싶은 곳과 시간대,\n인원을 말하면 AI가 열차를 제시한다.",
+      "x": 80,
+      "y": 1370,
+      "width": 920,
+      "size": 54,
+      "weight": 500,
+      "color": "#fff7e9",
+      "align": "left"
+    },
+    {
+      "name": "출처",
+      "text": "자료 · 과학기술정보통신부·코레일 협약",
+      "x": 80,
+      "y": 1715,
+      "width": 920,
+      "size": 30,
+      "weight": 500,
+      "color": "#fff7e9",
+      "align": "left"
+    },
+    {
+      "name": "삽화 표시",
+      "text": "AI 삽화",
+      "x": 80,
+      "y": 1845,
+      "width": 920,
+      "size": 29,
+      "weight": 500,
+      "color": "#eabe91",
+      "align": "left"
+    }
+  ],
+  [
+    {
+      "name": "매체",
+      "text": "동네일보  /  04",
+      "x": 80,
+      "y": 84,
+      "width": 920,
+      "size": 36,
+      "weight": 700,
+      "color": "#eabe91",
+      "align": "left"
+    },
+    {
+      "name": "제목",
+      "text": "첫날 어디까지\n쓸 수 있었을까?",
+      "x": 80,
+      "y": 190,
+      "width": 920,
+      "size": 92,
+      "weight": 700,
+      "color": "#fff7e9",
+      "align": "left"
+    },
+    {
+      "name": "본문",
+      "text": "SKT와 카카오는 출시 전 KTX 예매를 예고했다. 첫날 서비스별로 어디까지 가능했는지는 기사에서 확인되지 않았다.",
+      "x": 80,
+      "y": 1365,
+      "width": 920,
+      "size": 54,
+      "weight": 500,
+      "color": "#fff7e9",
+      "align": "left"
+    },
+    {
+      "name": "출처",
+      "text": "‘모두의 AI’ 15일 출시…SKT·카카오, 대화형 KTX 예매 예고\nhttps://heyjin.gltr-ous.us/articles/4338913862b6.html",
+      "x": 80,
+      "y": 1715,
+      "width": 920,
+      "size": 30,
+      "weight": 500,
+      "color": "#fff7e9",
+      "align": "left"
+    },
+    {
+      "name": "삽화 표시",
+      "text": "AI 삽화",
+      "x": 80,
+      "y": 1845,
+      "width": 920,
+      "size": 29,
+      "weight": 500,
+      "color": "#eabe91",
+      "align": "left"
+    }
+  ]
+]

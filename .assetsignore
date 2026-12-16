@@ -1,0 +1,4 @@
+editor-assets/*.png
+newsroom-worker/
+source-watch/
+.git/

@@ -1,0 +1,20 @@
+name = "moondo-20261214-room-48"
+main = "worker.js"
+compatibility_date = "2026-12-16"
+workers_dev = false
+preview_urls = false
+routes = [{ pattern = "heyjin.gltr-ous.us/*", zone_name = "gltr-ous.us" }]
+
+[assets]
+directory = ".."
+binding = "ASSETS"
+run_worker_first = ["/admin*", "/api/admin/*", "/editor-assets", "/editor-assets/*"]
+
+[[d1_databases]]
+binding = "DB"
+database_name = "heyjin-card-news"
+database_id = "c293a2de-3898-4097-bc9f-a5307917efa2"
+
+[[r2_buckets]]
+binding = "MEDIA"
+bucket_name = "heyjin-card-media"
